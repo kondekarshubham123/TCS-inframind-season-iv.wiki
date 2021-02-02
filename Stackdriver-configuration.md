@@ -1,1 +1,0 @@
-# Stackdriver configuration
