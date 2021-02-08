@@ -18,7 +18,10 @@
 |Storage capacity| None |
 
 
-# Instance template configuration
+# Instance template and Instance groups configuration
+|Instance template Configuration |Instance groups configuration|
+|--|--|
+|<table> <tr><th> Key </th><th> Value </th></tr><tr><td> Name </td><td> my-wordpress-template </td></tr> <tr><td> Zone </td><td> us-central1-a </td></tr> <tr><td>  machineType </td><td> e2-medium </td></tr> <tr><td>  network </td><td> mypronetwork </td></tr> <tr><td>  Boot Image </td><td> Debian-9 </td></tr>   <tr><td>  Startup Script </td><td> [Script](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/dminfra/startup-script.sh) </td></tr> <tr><td>  Tags </td><td> wordpress </td></tr> </table>| <table> <tr><th> Key1 </th><th> Value1 </th></tr><tr><td> Name </td><td> None </td></tr> <tr><td> Network </td><td> None </td></tr> <tr><td> Source Ranges </td><td> None </td></tr> <tr><th> Key2 </th><th> Value2 </th></tr><tr><td> Name </td><td> None </td></tr> <tr><td> Network </td><td> None </td></tr> <tr><td> Source Ranges </td><td> None </td></tr> </table>|
 
 # Load Balancer configuration
 
