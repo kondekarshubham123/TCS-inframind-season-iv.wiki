@@ -28,7 +28,7 @@ cd ~/TCS-inframind-season-iv/dminfra
 
 Step 4. Preview your Deployment
 
-Give name to your deployment by replacing [Deployment_Name] variable with any name.
+Give name to your deployment by replacing [Deployment_Name] variable with any name and [config.yaml] with configuration file.
 
 ```markdown
 gcloud deployment-manager deployments create [Deployment_Name] --config=[config.yaml] --preview
@@ -75,6 +75,7 @@ Step 5. Finally deploy your app
 ```markdown
 terraform apply
 ```
+type `yes` to accept all the configurations.
 
 and :sparkles: **congratulations** :sparkles: you have successfully deployed high availability wordpress app using terraform.
 
