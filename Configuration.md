@@ -11,7 +11,8 @@
 | Instance ID   |master-instance-{Random suffix}  |
 | Root Password |   changeme    |
 |   Type        |   MySQL 5.7   |
-|region       | us-central1     |
+|region         | us-central1   |
+|Network name   | mypronetwork  |
 |Connectivity   | :heavy_check_mark: Private IP and :heavy_check_mark: Public IP |
 | Machine Type  | db-n1-standard-1 (1-vcpu ,3.7GB Memory)         |
 |Storage capacity| 10GB |
