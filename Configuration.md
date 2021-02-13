@@ -8,14 +8,14 @@
 
 |      Key      |     Value     |
 | ------------- | ------------- |
-| Instance ID   |   _InName_    |
-| Root Password |   ****        |
+| Instance ID   |master-instance-{Random suffix}  |
+| Root Password |   changeme    |
 |   Type        |   MySQL 5.7   |
-|Instance connection name |NONE |
-|Location       | NONE          |
+|region       | us-central1     |
 |Connectivity   | :heavy_check_mark: Private IP and :heavy_check_mark: Public IP |
-| Machine Type  | None          |
-|Storage capacity| None |
+| Machine Type  | db-n1-standard-1 (1-vcpu ,3.7GB Memory)         |
+|Storage capacity| 10GB |
+|Deletion Protection|:heavy_check_mark: | 
 
 
 # Instance template and Instance groups configuration
