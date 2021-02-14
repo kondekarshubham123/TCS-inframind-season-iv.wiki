@@ -25,5 +25,12 @@
 |<table> <tr><th> Key </th><th> Value </th></tr><tr><td> Name </td><td> my-wordpress-template </td></tr> <tr><td> Zone </td><td> us-central1-a </td></tr> <tr><td>  machineType </td><td> e2-medium </td></tr> <tr><td>  network </td><td> mypronetwork </td></tr> <tr><td>  Boot Image </td><td> Debian-9 </td></tr>   <tr><td>  Startup Script </td><td> [Script](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/dminfra/startup-script.sh) </td></tr> <tr><td>  Tags </td><td> wordpress </td></tr> </table>| <table> <tr><th> Key1 </th><th> Value1 </th></tr><tr><td> Name </td><td> my-wordpress-template-us-igm </td></tr> <tr><td> Instance Template </td><td> my-wordpress-template </td></tr> <tr><td> Min Replicas </td><td> 1 </td></tr> <tr><td> Max Replicas </td><td> 3 </td></tr> <tr><td> Condition </td><td> CPU utilization 70% </td></tr></table>|
 
 # Load Balancer configuration
+|      Key      |     Value     |
+| ------------- | ------------- |
+| Type   |HTTP(S) Load Balancing|
+| Internet facing |From Internet to my VMs |
+|Name| mylbhandler |
+|Backend Service| Instance Group: my-wordpress-template-us-igm <p> Balencing Mode : Utilization<p>Maximum RPM: 70%|
+|Front-End configuration|Protocol: HTTP <p>IP version: IPV4 <p>IP Address: Ephemeral|
 
 # Stack driver configuration
