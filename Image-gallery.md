@@ -81,14 +81,14 @@ Above image shows the interface of wordpress app
 ## 04. Settings
 
 
-#### fig: Wordpress Site
+#### fig: Setting 01
 ![Setting](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/SE01.png)
 
 Above image shows the configuration interface Autoscaling
 
 ---
 
-#### fig: Wordpress Site
+#### fig: Setting 02
 ![Setting](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/SE02.png)
 
 Above image shows the actual Autoscaling instances after sending traffic to IP
