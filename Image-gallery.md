@@ -58,6 +58,24 @@ basically, this command will start the deployment and gives final status of our 
 ---
 ## 03. Wordpress App
 
+#### fig: Wordpress Installation
+![Wordpress](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/WP01.png)
+
+Above image shows the interface of wordpress-app in first time installation.
+
+---
+#### fig: Wordpress Site
+![Wordpress](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/WP02.png)
+
+Above image shows the interface wordpress configuration account
+
+---
+
+#### fig: Wordpress Site
+![Wordpress](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/WP03.png)
+
+Above image shows the interface of wordpress app
+
 ---
 
 ## 04. Settings
