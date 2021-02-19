@@ -31,6 +31,34 @@ Above image shows the GUI of Deployment Manager.
 ---
 ## 02. Terraform
 
+#### fig: terraform init
+![Terraform 01](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/TF01.png)
+
+Above image shows the how interface looks like after running `terraform init` command 
+
+basically, this command will download all the providers. 
+---
+#### fig: terraform plan
+![Terraform 02](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/TF02.png)
+
+Above image shows the how interface looks like after running `terraform plan` command 
+
+basically, this command will give the preview of all the google cloud resources being using for deployment
+
+---
+#### fig: terraform apply
+![Terraform 03](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/TF03.png)
+
+Above image shows the how interface looks like after running `terraform apply` command 
+
+basically, this command will start the deployment and gives final status of our deployment
+
+
+---
 ## 03. Wordpress App
 
+---
+
 ## 04. Settings
+
+---
