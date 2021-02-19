@@ -101,3 +101,8 @@ Above image shows the actual Autoscaling instances after sending traffic to IP
 Above image shows the instance running after removing traffic
 
 ---
+
+#### fig: Stackdriver Workspace
+![Setting](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/SE04.png)
+
+Above image shows Stackdriver graphs for VM instace
