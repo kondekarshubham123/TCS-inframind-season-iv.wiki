@@ -34,3 +34,8 @@
 |Front-End configuration|Protocol: HTTP <p>IP version: IPV4 <p>IP Address: Ephemeral|
 
 # Stack driver configuration
+|      Key      |     Value     |
+| ------------- | ------------- |
+| Resource Type | VM Instance   |
+| Metric        |CPU Usage      |
+| Period        | 1-minute      |
