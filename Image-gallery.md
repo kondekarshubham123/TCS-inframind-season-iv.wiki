@@ -94,4 +94,10 @@ Above image shows the configuration interface Autoscaling
 Above image shows the actual Autoscaling instances after sending traffic to IP
 
 ---
+
+#### fig: Setting 03
+![Setting](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/SE03.png)
+
+Above image shows the instance running after removing traffic
+
 ---
