@@ -63,16 +63,17 @@ Step 3. Change your current directory to `tfinfra`
 cd ~/TCS-inframind-season-iv/tfinfra
 ```
 
-Step 4. Preview your Deployment
+Step 4. Preview all the directory and check configurations
 
 ```markdown
 terraform init
-terraform plan
+terraform validate
 ```
 
-Step 5. Finally deploy your app
+Step 5. show changes for current configurations and finally deploy your app
 
 ```markdown
+terraform plan
 terraform apply
 ```
 type `yes` to accept all the configurations.
