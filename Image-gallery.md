@@ -37,6 +37,7 @@ Above image shows the GUI of Deployment Manager.
 Above image shows the how interface looks like after running `terraform init` command 
 
 basically, this command will download all the providers. 
+
 ---
 #### fig: terraform plan
 ![Terraform 02](https://github.com/kondekarshubham123/TCS-inframind-season-iv/blob/main/DOCS/screenshots/TF02.png)
